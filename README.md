@@ -1,4 +1,4 @@
-
+ 
 # ✉️ MailGenix AI
 
 ### Intelligent Emails. Smarter Decisions. Human Control.
